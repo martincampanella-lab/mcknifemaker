@@ -1,1 +1,192 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alaskan Knife | MC Knifemaker</title>
+  <meta name="description" content="Alaskan Knife handmade by Martin Campanella, MC Knifemaker. 1070 carbon steel, Sambar stag handle and tooled leather sheath.">
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    .knife-detail {
+      max-width: 1150px;
+      margin: 0 auto;
+      padding: 70px 24px 100px;
+    }
+
+    .knife-back {
+      display: inline-block;
+      margin-bottom: 35px;
+      color: var(--gold);
+      text-decoration: none;
+    }
+
+    .knife-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 55px;
+      align-items: start;
+    }
+
+    .knife-main-image {
+      width: 100%;
+      display: block;
+      object-fit: contain;
+      background: var(--panel);
+      border: 1px solid var(--line);
+    }
+
+    .knife-thumbnails {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .knife-thumbnails img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      cursor: pointer;
+      border: 1px solid var(--line);
+    }
+
+    .knife-info h1 {
+      margin-top: 0;
+    }
+
+    .knife-sold {
+      display: inline-block;
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin: 12px 0 30px;
+    }
+
+    .knife-specs {
+      border-top: 1px solid var(--line);
+      margin-top: 20px;
+    }
+
+    .knife-specs p {
+      padding: 12px 0;
+      margin: 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--text);
+    }
+
+    .knife-specs strong {
+      color: var(--gold);
+    }
+
+    @media (max-width: 760px) {
+      .knife-layout {
+        grid-template-columns: 1fr;
+        gap: 35px;
+      }
+
+      .knife-detail {
+        padding: 40px 18px 70px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a class="brand" href="index.html#home">
+    <img src="assets/logo-main.png" alt="MC Knifemaker logo">
+    <span>MC KNIFEMAKER</span>
+  </a>
+
+  <nav class="nav">
+    <a href="index.html#home">Home</a>
+    <a href="index.html#gallery">Gallery</a>
+    <a href="index.html#shop">Shop</a>
+    <a href="index.html#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="knife-detail">
+
+  <a class="knife-back" href="index.html#shop">← BACK TO SHOP</a>
+
+  <div class="knife-layout">
+
+    <div class="knife-gallery">
+
+      <img
+        id="mainKnifeImage"
+        class="knife-main-image"
+        src="assets/shop/knives/alaskan-knife/alaskan01.jpeg"
+        alt="MC Knifemaker Alaskan Knife"
+      >
+
+      <div class="knife-thumbnails">
+        <img
+          src="assets/shop/knives/alaskan-knife/alaskan01.jpeg"
+          alt="Alaskan Knife main view"
+          onclick="changeKnifeImage(this)"
+        >
+
+        <img
+          src="assets/shop/knives/alaskan-knife/alaskan02.jpeg"
+          alt="Alaskan Knife sheath detail"
+          onclick="changeKnifeImage(this)"
+        >
+
+        <img
+          src="assets/shop/knives/alaskan-knife/alaskan03.jpeg"
+          alt="Alaskan Knife reverse view"
+          onclick="changeKnifeImage(this)"
+        >
+      </div>
+
+    </div>
+
+    <div class="knife-info">
+
+      <p class="eyebrow">MC KNIFEMAKER · CUSTOM KNIFE</p>
+
+      <h1>ALASKAN KNIFE</h1>
+
+      <div class="knife-sold">SOLD</div>
+
+      <h2>SPECIFICATIONS</h2>
+
+      <div class="knife-specs">
+        <p><strong>Steel:</strong> 1070 Carbon Steel</p>
+        <p><strong>Blade:</strong> 4" Forged Blade</p>
+        <p><strong>Stock Thickness:</strong> 4 mm</p>
+        <p><strong>Handle:</strong> Sambar Stag</p>
+        <p><strong>OAL:</strong> 8.5"</p>
+        <p><strong>Sheath:</strong> Tooled High Carry Leather Sheath</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-brand">
+    <img src="assets/logo-main.png" alt="MC Knifemaker logo">
+    <span>MC KNIFEMAKER</span>
+  </div>
+  <p>Knifemaker &amp; Leathersmith · Buenos Aires, Argentina · Est. 2018</p>
+  <small>© 2026 MC Knifemaker. All rights reserved.</small>
+</footer>
+
+<script>
+function changeKnifeImage(image) {
+  document.getElementById("mainKnifeImage").src = image.src;
+  document.getElementById("mainKnifeImage").alt = image.alt;
+}
+</script>
+
+</body>
+</html>
+
